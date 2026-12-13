@@ -1,0 +1,1042 @@
+{
+  "application": "PurityProp",
+  "organization": "Heyram Infrastructure",
+  "generated_at": "2026-12-12 14:39:17",
+  "last_updated": "2026-12-12 14:39:17",
+  "property_type": "Vacant plot in a layout",
+  "metrics": {
+    "total_uploaded_documents": 5,
+    "classified_documents": 5,
+    "successfully_extracted_documents": 5,
+    "possible_discrepancies": 2,
+    "missing_documents": 0,
+    "documents_requiring_review": 3
+  },
+  "documents": [
+    {
+      "filename": "01_ec_matching.pdf",
+      "document_type": "Encumbrance Certificate (EC)",
+      "classification_confidence": 0.98,
+      "classification_status": "Classified",
+      "extraction_status": "Complete",
+      "fields": {
+        "ec_reference_number": {
+          "field_key": "ec_reference_number",
+          "field_name": "EC Reference Number",
+          "value": "EC/CHN/2025/88412",
+          "normalized_value": "EC/CHN/2025/88412",
+          "original_value": "EC/CHN/2025/88412",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "01_ec_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "property_details": {
+          "field_key": "property_details",
+          "field_name": "Property Details",
+          "value": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, measuring\n2400 Sq.Ft",
+          "normalized_value": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, measuring 2400 Sq.Ft",
+          "original_value": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, measuring\n2400 Sq.Ft",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "01_ec_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "survey_number": {
+          "field_key": "survey_number",
+          "field_name": "Survey Number",
+          "value": "123/4A",
+          "normalized_value": "123/4A",
+          "original_value": "123/4A",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "01_ec_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "transaction_date": {
+          "field_key": "transaction_date",
+          "field_name": "Transaction Date",
+          "value": "15/06/2023",
+          "normalized_value": "2023-06-15",
+          "original_value": "15/06/2023",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "01_ec_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "transaction_type": {
+          "field_key": "transaction_type",
+          "field_name": "Transaction Type",
+          "value": "Sale Deed (Doc No. 4512/2023)",
+          "normalized_value": "Sale Deed (Doc No. 4512/2023)",
+          "original_value": "Sale Deed (Doc No. 4512/2023)",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "01_ec_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "parties_names": {
+          "field_key": "parties_names",
+          "field_name": "Names of Parties",
+          "value": "Thiru. R. Ramesh (Executant), Tmt. Priya Sundaram (Claimant)",
+          "normalized_value": "r ramesh, priya sundaram",
+          "original_value": "Thiru. R. Ramesh (Executant), Tmt. Priya Sundaram (Claimant)",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "01_ec_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        }
+      },
+      "derived_attributes": {
+        "village": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "taluk": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "district": {
+          "value": "Chengalpattu",
+          "normalized_value": "chengalpattu",
+          "page": 1
+        },
+        "land_area": {
+          "value": "2400 Sq.Ft",
+          "normalized_value": "2,400.00 Sq.Ft (222.97 Sq.M)",
+          "page": 1
+        }
+      },
+      "ai_notes": null
+    },
+    {
+      "filename": "02_patta_chitta_matching.pdf",
+      "document_type": "Patta / Chitta",
+      "classification_confidence": 0.98,
+      "classification_status": "Classified",
+      "extraction_status": "Complete",
+      "fields": {
+        "patta_number": {
+          "field_key": "patta_number",
+          "field_name": "Patta Number",
+          "value": "PT-9045",
+          "normalized_value": "PT/9045",
+          "original_value": "PT-9045",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "survey_number": {
+          "field_key": "survey_number",
+          "field_name": "Survey Number",
+          "value": "123",
+          "normalized_value": "123",
+          "original_value": "123",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "subdivision_number": {
+          "field_key": "subdivision_number",
+          "field_name": "Subdivision Number",
+          "value": "4A",
+          "normalized_value": "4A",
+          "original_value": "4A",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "owner_name": {
+          "field_key": "owner_name",
+          "field_name": "Owner Name",
+          "value": "Priya Sundaram",
+          "normalized_value": "priya sundaram",
+          "original_value": "Priya Sundaram",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "land_area": {
+          "field_key": "land_area",
+          "field_name": "Land Area",
+          "value": "0-02.23 Hectares",
+          "normalized_value": "2,400.35 Sq.Ft (223.00 Sq.M)",
+          "original_value": "0-02.23 Hectares",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "village": {
+          "field_key": "village",
+          "field_name": "Village",
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "original_value": "Sholinganallur",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "taluk": {
+          "field_key": "taluk",
+          "field_name": "Taluk",
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "original_value": "Sholinganallur",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "district": {
+          "field_key": "district",
+          "field_name": "District",
+          "value": "Chengalpattu",
+          "normalized_value": "chengalpattu",
+          "original_value": "Chengalpattu",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "02_patta_chitta_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        }
+      },
+      "derived_attributes": {
+        "village": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "taluk": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "district": {
+          "value": "Chengalpattu",
+          "normalized_value": "chengalpattu",
+          "page": 1
+        },
+        "subdivision_number": {
+          "value": "4A",
+          "normalized_value": "4A",
+          "page": 1
+        },
+        "land_area": {
+          "value": "0-02.23 Hectares",
+          "normalized_value": "2,400.35 Sq.Ft (223.00 Sq.M)",
+          "page": 1
+        }
+      },
+      "ai_notes": null
+    },
+    {
+      "filename": "03_sale_deed_matching.pdf",
+      "document_type": "Sale Deed",
+      "classification_confidence": 0.98,
+      "classification_status": "Classified",
+      "extraction_status": "Complete",
+      "fields": {
+        "document_number": {
+          "field_key": "document_number",
+          "field_name": "Document Number",
+          "value": "4512/2023",
+          "normalized_value": "4512/2023",
+          "original_value": "4512/2023",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "registration_date": {
+          "field_key": "registration_date",
+          "field_name": "Registration Date",
+          "value": "15-06-2023",
+          "normalized_value": "2023-06-15",
+          "original_value": "15-06-2023",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "seller_name": {
+          "field_key": "seller_name",
+          "field_name": "Seller Name",
+          "value": "Thiru. R. Ramesh",
+          "normalized_value": "r ramesh",
+          "original_value": "Thiru. R. Ramesh",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "buyer_name": {
+          "field_key": "buyer_name",
+          "field_name": "Buyer Name",
+          "value": "Smt. Priya Sundaram",
+          "normalized_value": "priya sundaram",
+          "original_value": "Smt. Priya Sundaram",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "property_description": {
+          "field_key": "property_description",
+          "field_name": "Property Address / Description",
+          "value": "Vacant house site Plot No. 12, Green Park Avenue, Sholinganallur Village,\nSholinganallur Taluk, Chengalpattu District, Tamil Nadu. Land Area: 2400 Sq.Ft",
+          "normalized_value": "Vacant house site Plot No. 12, Green Park Avenue, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, Tamil Nadu. Land Area: 2400 Sq.Ft",
+          "original_value": "Vacant house site Plot No. 12, Green Park Avenue, Sholinganallur Village,\nSholinganallur Taluk, Chengalpattu District, Tamil Nadu. Land Area: 2400 Sq.Ft",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 2,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "survey_number": {
+          "field_key": "survey_number",
+          "field_name": "Survey Number",
+          "value": "123-4A",
+          "normalized_value": "123/4A",
+          "original_value": "123-4A",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 2,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "sale_amount": {
+          "field_key": "sale_amount",
+          "field_name": "Sale Amount",
+          "value": "Rs. 48,00,000/-",
+          "normalized_value": "INR 4,800,000.00",
+          "original_value": "Rs. 48,00,000/-",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "03_sale_deed_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        }
+      },
+      "derived_attributes": {
+        "village": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 2
+        },
+        "taluk": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 2
+        },
+        "district": {
+          "value": "Chengalpattu",
+          "normalized_value": "chengalpattu",
+          "page": 2
+        },
+        "land_area": {
+          "value": "2400 Sq.Ft",
+          "normalized_value": "2,400.00 Sq.Ft (222.97 Sq.M)",
+          "page": 2
+        }
+      },
+      "ai_notes": null
+    },
+    {
+      "filename": "04_parent_document_matching.pdf",
+      "document_type": "Parent Document",
+      "classification_confidence": 0.98,
+      "classification_status": "Classified",
+      "extraction_status": "Complete",
+      "fields": {
+        "document_number": {
+          "field_key": "document_number",
+          "field_name": "Document Number",
+          "value": "1820/2015",
+          "normalized_value": "1820/2015",
+          "original_value": "1820/2015",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "04_parent_document_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "registration_date": {
+          "field_key": "registration_date",
+          "field_name": "Registration Date",
+          "value": "20/08/2015",
+          "normalized_value": "2015-08-20",
+          "original_value": "20/08/2015",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "04_parent_document_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "previous_owner_name": {
+          "field_key": "previous_owner_name",
+          "field_name": "Previous Owner Name",
+          "value": "R. Ramesh",
+          "normalized_value": "r ramesh",
+          "original_value": "R. Ramesh",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "04_parent_document_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "property_description": {
+          "field_key": "property_description",
+          "field_name": "Property Description",
+          "value": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, Extent:\n5.51 Cents",
+          "normalized_value": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, Extent: 5.51 Cents",
+          "original_value": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, Extent:\n5.51 Cents",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "04_parent_document_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "survey_number": {
+          "field_key": "survey_number",
+          "field_name": "Survey Number",
+          "value": "123/4A",
+          "normalized_value": "123/4A",
+          "original_value": "123/4A",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "04_parent_document_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        }
+      },
+      "derived_attributes": {
+        "village": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "taluk": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "district": {
+          "value": "Chengalpattu",
+          "normalized_value": "chengalpattu",
+          "page": 1
+        },
+        "land_area": {
+          "value": "5.51 Cents",
+          "normalized_value": "2,400.16 Sq.Ft (222.98 Sq.M)",
+          "page": 1
+        }
+      },
+      "ai_notes": null
+    },
+    {
+      "filename": "05_dtcp_approval_matching.pdf",
+      "document_type": "DTCP / CMDA Approval",
+      "classification_confidence": 0.98,
+      "classification_status": "Classified",
+      "extraction_status": "Complete",
+      "fields": {
+        "approval_number": {
+          "field_key": "approval_number",
+          "field_name": "Approval Number",
+          "value": "DTCP/2014/LP-318",
+          "normalized_value": "DTCP/2014/LP/318",
+          "original_value": "DTCP/2014/LP-318",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "05_dtcp_approval_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "approving_authority": {
+          "field_key": "approving_authority",
+          "field_name": "Approving Authority",
+          "value": "Directorate of Town and Country Planning (DTCP)",
+          "normalized_value": "Directorate of Town and Country Planning (DTCP)",
+          "original_value": "Directorate of Town and Country Planning (DTCP)",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "05_dtcp_approval_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "approval_date": {
+          "field_key": "approval_date",
+          "field_name": "Approval Date",
+          "value": "10/04/2014",
+          "normalized_value": "2014-04-10",
+          "original_value": "10/04/2014",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "05_dtcp_approval_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "layout_project_name": {
+          "field_key": "layout_project_name",
+          "field_name": "Layout / Project Name",
+          "value": "Green Park Avenue Layout",
+          "normalized_value": "Green Park Avenue Layout",
+          "original_value": "Green Park Avenue Layout",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "05_dtcp_approval_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "survey_number": {
+          "field_key": "survey_number",
+          "field_name": "Survey Number",
+          "value": "123/4A",
+          "normalized_value": "123/4A",
+          "original_value": "123/4A",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "05_dtcp_approval_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        },
+        "location": {
+          "field_key": "location",
+          "field_name": "Location",
+          "value": "Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District",
+          "normalized_value": "sholinganallur sholinganallur chengalpattu",
+          "original_value": "Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District",
+          "original_status": "Extracted",
+          "corrected_value": null,
+          "is_manually_corrected": false,
+          "source_document": "05_dtcp_approval_matching.pdf",
+          "page": 1,
+          "extraction_method": "PyMuPDF Embedded Text + Rule-Based",
+          "confidence": 0.9,
+          "status": "Extracted",
+          "notes": null
+        }
+      },
+      "derived_attributes": {
+        "village": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "taluk": {
+          "value": "Sholinganallur",
+          "normalized_value": "sholinganallur",
+          "page": 1
+        },
+        "district": {
+          "value": "Chengalpattu",
+          "normalized_value": "chengalpattu",
+          "page": 1
+        }
+      },
+      "ai_notes": null
+    }
+  ],
+  "comparisons": [
+    {
+      "field_name": "Survey Number",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "123/4A",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "123 (Subdiv: 4A)",
+        "03_sale_deed_matching.pdf (Sale Deed)": "123-4A",
+        "04_parent_document_matching.pdf (Parent Document)": "123/4A",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "123/4A"
+      },
+      "status": "Match",
+      "explanation": "Normalized survey number(s) match across compared documents: 123/4A."
+    },
+    {
+      "field_name": "Subdivision Number",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "4A",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "4A",
+        "03_sale_deed_matching.pdf (Sale Deed)": "4A",
+        "04_parent_document_matching.pdf (Parent Document)": "4A",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "4A"
+      },
+      "status": "Match",
+      "explanation": "Subdivision number(s) align (4A)."
+    },
+    {
+      "field_name": "Village",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "Sholinganallur",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "Sholinganallur",
+        "03_sale_deed_matching.pdf (Sale Deed)": "Sholinganallur",
+        "04_parent_document_matching.pdf (Parent Document)": "Sholinganallur",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "Sholinganallur"
+      },
+      "status": "Match",
+      "explanation": "Village matches across documents after spelling normalization."
+    },
+    {
+      "field_name": "Taluk",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "Sholinganallur",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "Sholinganallur",
+        "03_sale_deed_matching.pdf (Sale Deed)": "Sholinganallur",
+        "04_parent_document_matching.pdf (Parent Document)": "Sholinganallur",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "Sholinganallur"
+      },
+      "status": "Match",
+      "explanation": "Taluk matches across documents after spelling normalization."
+    },
+    {
+      "field_name": "District",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "Chengalpattu",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "Chengalpattu",
+        "03_sale_deed_matching.pdf (Sale Deed)": "Chengalpattu",
+        "04_parent_document_matching.pdf (Parent Document)": "Chengalpattu",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "Chengalpattu"
+      },
+      "status": "Match",
+      "explanation": "District matches across documents after spelling normalization."
+    },
+    {
+      "field_name": "Property Location / Description",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, measuring\n2400 Sq.Ft",
+        "03_sale_deed_matching.pdf (Sale Deed)": "Vacant house site Plot No. 12, Green Park Avenue, Sholinganallur Village,\nSholinganallur Taluk, Chengalpattu District, Tamil Nadu. Land Area: 2400 Sq.Ft",
+        "04_parent_document_matching.pdf (Parent Document)": "Plot No. 12, Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District, Extent:\n5.51 Cents",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "Sholinganallur Village, Sholinganallur Taluk, Chengalpattu District"
+      },
+      "status": "Match",
+      "explanation": "Property location and description keywords consistently align across documents."
+    },
+    {
+      "field_name": "Land Area / Extent",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "2400 Sq.Ft [2,400.00 Sq.Ft]",
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "0-02.23 Hectares [2,400.35 Sq.Ft]",
+        "03_sale_deed_matching.pdf (Sale Deed)": "2400 Sq.Ft [2,400.00 Sq.Ft]",
+        "04_parent_document_matching.pdf (Parent Document)": "5.51 Cents [2,400.16 Sq.Ft]"
+      },
+      "status": "Match",
+      "explanation": "Converted land areas match within 2% rounding tolerance (2,400.00 to 2,400.35 Sq.Ft)."
+    },
+    {
+      "field_name": "Owner Name (Patta vs Sale Deed)",
+      "documents_compared": [
+        "02_patta_chitta_matching.pdf (Patta / Chitta)",
+        "03_sale_deed_matching.pdf (Sale Deed)"
+      ],
+      "values_by_document": {
+        "02_patta_chitta_matching.pdf (Patta / Chitta)": "Priya Sundaram",
+        "03_sale_deed_matching.pdf (Sale Deed)": "Buyer: Smt. Priya Sundaram | Seller: Thiru. R. Ramesh"
+      },
+      "status": "Match",
+      "explanation": "Patta owner matches Sale Deed buyer. Names match after normalization (exact)."
+    },
+    {
+      "field_name": "Title Chain (Seller vs Parent Owner)",
+      "documents_compared": [
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)"
+      ],
+      "values_by_document": {
+        "03_sale_deed_matching.pdf (Sale Deed)": "Seller: Thiru. R. Ramesh",
+        "04_parent_document_matching.pdf (Parent Document)": "Previous Owner: R. Ramesh"
+      },
+      "status": "Match",
+      "explanation": "Names match after normalization (exact). (Checks whether Sale Deed Seller aligns with Parent Document holder.)"
+    },
+    {
+      "field_name": "Party Names (EC vs Deeds)",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "Thiru. R. Ramesh (Executant), Tmt. Priya Sundaram (Claimant)",
+        "03_sale_deed_matching.pdf (Sale Deed)": "Seller: Thiru. R. Ramesh | Buyer: Smt. Priya Sundaram",
+        "04_parent_document_matching.pdf (Parent Document)": "Owner: R. Ramesh"
+      },
+      "status": "Match",
+      "explanation": "EC party comparison against deed parties: Names match after normalization (exact)."
+    },
+    {
+      "field_name": "Document Number (EC Cross-Reference)",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "EC Ref: EC/CHN/2025/88412",
+        "03_sale_deed_matching.pdf (Sale Deed)": "4512/2023",
+        "04_parent_document_matching.pdf (Parent Document)": "1820/2015"
+      },
+      "status": "Needs manual or professional review",
+      "explanation": "EC may cover a limited period or omits explicit deed number(s): 04_parent_document_matching.pdf (1820/2015). Verify EC search period against SRO records."
+    },
+    {
+      "field_name": "Approval Number",
+      "documents_compared": [
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "DTCP/2014/LP-318"
+      },
+      "status": "Cannot compare",
+      "explanation": "Only one approval number available; no second reference to cross-compare."
+    },
+    {
+      "field_name": "Approving Authority",
+      "documents_compared": [
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "Directorate of Town and Country Planning (DTCP)"
+      },
+      "status": "Cannot compare",
+      "explanation": "Only one approving authority extracted; cannot cross-compare."
+    },
+    {
+      "field_name": "Document & Transaction Dates",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "15/06/2023 (2023-06-15)",
+        "03_sale_deed_matching.pdf (Sale Deed)": "15-06-2023 (2023-06-15)",
+        "04_parent_document_matching.pdf (Parent Document)": "20/08/2015 (2015-08-20)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "10/04/2014 (2014-04-10)"
+      },
+      "status": "Match",
+      "explanation": "All extracted dates are valid calendar dates."
+    },
+    {
+      "field_name": "Chronological Order of Documents",
+      "documents_compared": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)"
+      ],
+      "values_by_document": {
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))": "15/06/2023 (2023-06-15)",
+        "03_sale_deed_matching.pdf (Sale Deed)": "15-06-2023 (2023-06-15)",
+        "04_parent_document_matching.pdf (Parent Document)": "20/08/2015 (2015-08-20)",
+        "05_dtcp_approval_matching.pdf (DTCP / CMDA Approval)": "10/04/2014 (2014-04-10)"
+      },
+      "status": "Match",
+      "explanation": "Document dates follow a logical chronological sequence (Parent/Approval <= Sale Deed <= EC)."
+    }
+  ],
+  "expected_documents": {
+    "property_type": "Vacant plot in a layout",
+    "needs_clarification": false,
+    "clarification_message": null,
+    "items": [
+      {
+        "document_type": "Sale Deed",
+        "status": "Uploaded",
+        "uploaded_files": [
+          "03_sale_deed_matching.pdf"
+        ],
+        "requirement_level": "Expected",
+        "rationale": "Primary current conveyance deed"
+      },
+      {
+        "document_type": "Parent Document",
+        "status": "Uploaded",
+        "uploaded_files": [
+          "04_parent_document_matching.pdf"
+        ],
+        "requirement_level": "Expected",
+        "rationale": "Prior title / link deed establishing chain of title"
+      },
+      {
+        "document_type": "Encumbrance Certificate (EC)",
+        "status": "Uploaded",
+        "uploaded_files": [
+          "01_ec_matching.pdf"
+        ],
+        "requirement_level": "Expected",
+        "rationale": "Encumbrance Certificate showing registered transactions"
+      },
+      {
+        "document_type": "Patta / Chitta",
+        "status": "Uploaded",
+        "uploaded_files": [
+          "02_patta_chitta_matching.pdf"
+        ],
+        "requirement_level": "Expected",
+        "rationale": "Revenue land ownership / survey record"
+      },
+      {
+        "document_type": "DTCP / CMDA Approval",
+        "status": "Uploaded",
+        "uploaded_files": [
+          "05_dtcp_approval_matching.pdf"
+        ],
+        "requirement_level": "Expected",
+        "rationale": "Required for plots in an approved layout"
+      },
+      {
+        "document_type": "Property Tax Receipt",
+        "status": "Not uploaded",
+        "uploaded_files": [],
+        "requirement_level": "Applicable / Recommended",
+        "rationale": "Property / Vacant Land Tax Receipt (where assessed)"
+      }
+    ],
+    "missing_expected_count": 0
+  },
+  "discrepancies": [
+    {
+      "issue": "Document Number (EC Cross-Reference) requires review",
+      "attention_level": "Review Needed",
+      "involved_documents": [
+        "01_ec_matching.pdf (Encumbrance Certificate (EC))",
+        "03_sale_deed_matching.pdf (Sale Deed)",
+        "04_parent_document_matching.pdf (Parent Document)"
+      ],
+      "conflicting_values": "01_ec_matching.pdf (Encumbrance Certificate (EC)): EC Ref: EC/CHN/2025/88412 | 03_sale_deed_matching.pdf (Sale Deed): 4512/2023 | 04_parent_document_matching.pdf (Parent Document): 1820/2015",
+      "why_attention_needed": "EC may cover a limited period or omits explicit deed number(s): 04_parent_document_matching.pdf (1820/2015). Verify EC search period against SRO records.",
+      "recommended_action": "Possible discrepancy identified – professional review recommended. Confirm values manually or update via Manual Review.",
+      "professional_review_recommended": true
+    },
+    {
+      "issue": "Expected document not uploaded: Property Tax Receipt",
+      "attention_level": "Review Needed",
+      "involved_documents": [
+        "Property Packet"
+      ],
+      "conflicting_values": "Not uploaded",
+      "why_attention_needed": "Property / Vacant Land Tax Receipt (where assessed) (Applicable / Recommended for 'Vacant plot in a layout').",
+      "recommended_action": "Obtain and upload this document for complete preliminary verification, or confirm applicability with a qualified professional.",
+      "professional_review_recommended": true
+    }
+  ],
+  "official_checks": [
+    {
+      "source_name": "TNREGINET (tnreginet.gov.in)",
+      "date_of_checking": "2026-12-12 14:39:17",
+      "detail_checked": "EC Ref: EC/CHN/2025/88412 | Survey: 123/4A",
+      "result": "Not Automated – Manual Check Required",
+      "limitations": "Portal requires interactive CAPTCHA/login; PurityProp does not bypass access controls."
+    },
+    {
+      "source_name": "Tamil Nilam / TN e-Services (eservices.tn.gov.in)",
+      "date_of_checking": "2026-12-12 14:39:17",
+      "detail_checked": "Patta No: PT-9045 | Survey: 123 | District: Chengalpattu",
+      "result": "Not Automated – Manual Check Required",
+      "limitations": "Portal requires CAPTCHA verification; automated lookup not performed."
+    },
+    {
+      "source_name": "DTCP / CMDA Public Approval Portals",
+      "date_of_checking": "2026-12-12 14:39:17",
+      "detail_checked": "Approval No: DTCP/2014/LP-318 | Authority: Directorate of Town and Country Planning (DTCP)",
+      "result": "Not Automated – Manual Check Required",
+      "limitations": "Verify approval number directly against official DTCP/CMDA layout lists."
+    }
+  ],
+  "disclaimer": "These are preliminary findings. Please have them reviewed by a qualified professional before making any property decision."
+}
